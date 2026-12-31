@@ -9,9 +9,6 @@
 		"terminal.foreground": "#cccccc",
 		"terminalOverviewRuler.cursorForeground": "#f1dadacc",
 		"terminal.selectionBackground": "#cca0a0",
-		"statusBar.background": "#201f1f",
-		"statusBar.foreground": "#cbdfdf",
-		"statusBar.border": "#ff0000",
 		"terminal.ansiGreen": "#e09f9a",
 		"terminal.ansiBlue": "#4048b1",
 		"terminal.ansiCyan": "#15e7cb",
@@ -31,7 +28,21 @@
 		"editorBracketHighlight.foreground4": "#79B8B1",
 		"editorBracketHighlight.foreground5": "#C9A39A",
 		"editorBracketHighlight.foreground6": "#A0C2A5",
-		"editorBracketHighlight.unexpectedBracket.foreground": "#E78080"
+		"editorBracketHighlight.unexpectedBracket.foreground": "#E78080",
+		"button.background": "#3B5C59",
+		"button.foreground": "#E0E2E2",
+		"button.hoverBackground": "#4A706C",
+		"statusBar.background": "#3B5C59",
+		"statusBar.foreground": "#E0E2E2",
+		"statusBar.noFolderBackground": "#3B5C59",
+		"statusBar.noFolderForeground": "#E0E2E2",
+		"statusBar.border": "#3B5C59",
+		"statusBar.noFolderBorder": "#3B5C59",
+		"statusBar.debuggingBackground": "#59483F",
+		"statusBar.debuggingForeground": "#E0E2E2",
+		"textLink.foreground": "#79B8B1",
+		"textLink.activeForeground": "#9DCDC7",
+		"focusBorder": "#79B8B1"
 	},
 	"tokenColors": [
 		{
