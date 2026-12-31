@@ -11,3 +11,4 @@ Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how 
 - 0.2
 - 0.22
 - 0.3
+- 0.33

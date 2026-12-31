@@ -1,6 +1,6 @@
 # western-theme README
 
-## 0.3
+## 0.33
 ### test describtion(work is still in progress)
 
 This extension aims to:
